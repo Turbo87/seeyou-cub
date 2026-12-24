@@ -10,7 +10,7 @@ permissions: {}
 env:
   CARGO_TERM_COLOR: always
   # renovate: datasource=github-tags depName=rust lookupName=rust-lang/rust versioning=semver
-  RUST_VERSION: 1.100.1
+  RUST_VERSION: 1.101.0
   # renovate: datasource=github-releases depName=cargo-insta lookupName=mitsuhiko/insta versioning=semver
   CARGO_INSTA_VERSION: 1.49.0
 
